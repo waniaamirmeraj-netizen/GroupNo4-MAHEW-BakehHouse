@@ -11,6 +11,12 @@ Our brand is thoughtfully designed for dessert enthusiasts, boutique event plann
 ✨ Our Mission Statement
 To craft moments of pure joy and celebration by combining the finest baking ingredients with beautiful seasonal floral elements, ensuring unparalleled quality, elegance, and service in every treat package.
 
+🌸 Our Tagline
+
+"Baked with Love, Blossomed with Beauty."
+
+Where every sweet treat and floral arrangement turns an ordinary moment into a beautiful memory.
+
 🩰 Brand Idea Description
 The core concept behind our brand identity balances romantic coquette details with a warm pastry-shop aesthetic. Using soft pastel color schemes, warm fonts, and floral details, we create an atmosphere of lighthearted charm, comfort, and premium sweetness.
 
