@@ -4,7 +4,7 @@
 ## Short Description
 🌸 Business Concept
 Mahew Bakehouse is an elite boutique patisserie specializing in European-style cupcakes, premium custom soft-baked cookies, and custom hand-picked floral bouquets. We blend the worlds of fine pastry arts and floral design into beautifully curated gift combinations.
-
+    "When Sweetness Makes Bloom."
 🎯 Target Audience
 Our brand is thoughtfully designed for dessert enthusiasts, boutique event planners, and premium gift shoppers across Lahore who appreciate an elegant, high-end presentation and custom artisanal flavors.
 
