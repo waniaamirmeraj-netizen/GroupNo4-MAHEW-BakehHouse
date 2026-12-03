@@ -25,7 +25,7 @@ The core concept behind our brand identity balances romantic coquette details wi
 * **Member 1:** WANIA AMIR (F26BSCS040)
 * **Member 2:** Ameer e haram (F26BSCS002)
 * **Member 3:** Hifza Shahid (F26BSCS009)
-* **Member 4:** Syeda eisha (F26BSCS056)
+* **Member 4:** Syeda Eisha Mansoor (F26BSCS056)
 * **Member 5:** Mehar un Nisa (F26BSCS026)
 
 ## Live Website Link
